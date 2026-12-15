@@ -2,7 +2,9 @@
 
 ## Local setup and walkthrough
 
-Use the Windows bootstrap in the [README](../README.md). SQLite, private objects and the optional local queue live under the ignored runtime directory. Public-demo services are separate from that working copy.
+Follow the [Windows setup instructions](../README.md#run-locally-on-windows-x64) and leave the launcher running. Open separate browser sessions for the recruiter and candidate so you can switch roles without signing out. For repeat walkthroughs, use the [saved test login commands](../README.md#saved-test-login) for each role.
+
+SQLite, private objects and the optional local queue live under the ignored runtime directory. Public-demo services are separate from that working copy.
 
 1. Publish a synthetic job with **Python**, a skills criterion with required evidence **Python**, scale 5 and weight 40. Add **Aptitude** with type **aptitude**, scale 10 and weight 60. Create the candidate, application and aptitude invitation.
 2. Claim the private code in the candidate account. Enable recruiter upload for the application, or upload a fictional resume directly. On a new candidate record, invitation claim establishes account ownership before recruiter-upload consent can be recorded.
@@ -119,6 +121,6 @@ See the [evaluation and readiness architecture](architecture/evaluation-and-read
 | Repository | Six repository-safeguard tests passed. Historical inspection found one reachable environment blob matching a provider credential signature. Credential rotation must be confirmed with the provider. |
 | Deployment | The seven-service Compose file validated against the Compose specification. Local verification used native processes. Check the GitHub Actions run for the pushed commit for the Linux container result. |
 
-The [code follow-up walkthrough](../README.md#demo-a-code-follow-up) uses the local question generator for a key-free presentation. For a Gemini presentation, configure a fresh provider key and rehearse with the intended microphone and browser.
+To demonstrate the [code follow-up](../README.md#after-the-clock-stops) without an API key, use the local question generator. For a Gemini presentation, configure a fresh provider key and rehearse with the intended microphone and browser.
 
 A passing fixture does not measure a model’s performance on real hiring data. The release needs human review of real-world rubric relevance, privacy policy and operating controls before consequential use.
